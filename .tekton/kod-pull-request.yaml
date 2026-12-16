@@ -154,7 +154,7 @@ spec:
         - name: name
           value: init
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:2f9031d2eba9fb3d7029bb5f30d0e2c0d3f5073dd17ac6a852b0494440ed9b5a
+          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:afdfe20be5a7ac3e4e1f621e91944306518921c7bbd74fc5a0699950816369a2
         - name: kind
           value: task
         resolver: bundles
@@ -193,7 +193,7 @@ spec:
         - name: name
           value: prefetch-dependencies
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.12.2@sha256:d04f9c1c6ee312a5d61f323922100b40d9289581bb3987a81d311989d30cc25c
+          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.13.0@sha256:c331320b0321660d4018ea4c88394cc98dddc3513e9b83814930052a4a2eec05
         - name: kind
           value: task
         resolver: bundles
@@ -507,7 +507,7 @@ spec:
         - name: name
           value: apply-tags
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:cf4fef2a07ecd2ac8dc8df32ec8ab26ecbd97d8d6bd411bf290efb77986cc78a
+          value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:189dc3fde4721eccc6c83e23781b73733ca60304f4df0d84c8f6996a70f5bbc6
         - name: kind
           value: task
         resolver: bundles
