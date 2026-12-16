@@ -190,7 +190,7 @@ spec:
         - name: name
           value: prefetch-dependencies
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.13.0@sha256:c331320b0321660d4018ea4c88394cc98dddc3513e9b83814930052a4a2eec05
+          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.13.0@sha256:70ee08adf863379f28599895697b709194231d81b26ec0050c710969162260e7
         - name: kind
           value: task
         resolver: bundles
